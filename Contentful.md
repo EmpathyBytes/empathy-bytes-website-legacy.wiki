@@ -3,11 +3,10 @@
 ### Fields
 **Title**
 _Short Text_\
-
 The primary heading of the article.
 
 **Content**
-_Rich Text_\\
+_Rich Text_\
 All of the information inside the body of the article.
 
 ## Members
