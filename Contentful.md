@@ -1,5 +1,5 @@
 # Content Types
-## Blog Post\
+## Blog Post
 Use this content type to write up articles. Rich text supports embedding hyperlinks and media assets that are uploaded to the Contentful media library.
 ### Fields
 **Title**\
@@ -10,7 +10,7 @@ The primary heading of the article.
 _Rich Text_\
 All of the information inside the body of the article.
 
-## Members\
+## Members
 Use this content type to list out team members.
 ### Fields
 **Name**\
