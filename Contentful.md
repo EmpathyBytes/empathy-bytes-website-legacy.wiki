@@ -1,4 +1,5 @@
 # Content Types
+For Contentful login credentials, please ask a team lead.
 ## Blog Post
 Use this content type to write up articles. Rich text supports embedding hyperlinks and media assets that are uploaded to the Contentful media library.
 ### Fields
